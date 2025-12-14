@@ -1,0 +1,284 @@
+@charset "UTF-8";
+
+/* 
+
+
+       00OO80                                        
+     000OOOOOO88                                      
+   00OOOO0000OOO800 
+  000O         ZOOO8 
+.OO$0            $8OO                                  
+08O0              OOO0                                  
+OOO[==============]O880                                 
+OO0 :    / \\    : OO0                                
+OO8  ===     ===   0OO0                                 
+0OOO              $OO00                                 
+00OOO            OOO00;                                 
+ 00OOO          OO8000 
+0000N8OO      00OOO80  
+000000000000000000000
+000OOOOOOOOOOOOO0000     ;       CODE BY < AMIRAH SORFINA >                
+  000OOOOOOOOOOOOOON8N00:`       CPDD2                     
+     0NNNNNNNNNNN               
+       NNNNNN
+    
+
+                               */
+
+
+/* CSS Document */
+
+@font-face{font-family:"digital7";src:url("fonts/digital7.eot");/* IE9 Compat Modes */
+ src:url("fonts/digital7.eot?#iefix") format("embedded-opentype"), /* IE6-IE8 */
+ url("fonts/digital7.otf") format("opentype"), /* Open Type Font */
+ url("fonts/digital7.svg") format("svg"), /* Legacy iOS */
+ url("fonts/digital7.ttf") format("truetype"), /* Safari, Android, iOS */
+ url("fonts/digital7.woff") format("woff");/* Modern Browsers */
+ font-weight:normal;font-style:normal;}
+@page{size:landscape;}
+html,body{size:landscape;background-color:black;width:100%;height:100%;text-align:left;font-family:"stellar";cursor:default;overflow:hidden;}
+body{background:black;/*-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;*/
+ margin:0;overflow:hidden;}
+#wrapper{position:absolute;min-width:1280px;width:100%;margin:0 0;z-index:999;size:landscape;}
+/*#bg{background-image:url(images/bg.png);width:1024px;height:768px;margin:0 auto;}
+.container{position:absolute;width:1024px;height:768px;top:0;left:50%;margin-left:-512px;}
+.main{width:1024px;height:768px;top:0;left:0;right:0;margin:0px auto;}
+*/
+
+input{cursor:text;background-color:rgb(255, 255, 255);font-family:"supComic";font-size:31px;}
+span{cursor:text;font-family:"digital7";font-size:25px;}
+input[type="text"i]{padding-top:5px;padding-right:5px;padding-bottom:5px;padding-left:5px;}
+p{cursor:default;-webkit-touch-callout:none;/* iOS Safari */
+ -webkit-user-select:none;/* Chrome/Safari/Opera */
+ -khtml-user-select:none;/* Konqueror */
+ -moz-user-select:none;/* Firefox */
+ -ms-user-select:none;/* Internet Explorer/Edge */
+ user-select:none;font-family:"supComic";}
+input{cursor:text;background-color:rgb(255, 255, 255);font-family:"supComic";font-size:31px;}
+input[type="text"i]{padding-top:5px;padding-right:5px;padding-bottom:5px;padding-left:5px;}
+input[type="radio"] + label{cursor:default;-webkit-touch-callout:none;/* iOS Safari */
+ -webkit-user-select:none;/* Chrome/Safari/Opera */
+ -khtml-user-select:none;/* Konqueror */
+ -moz-user-select:none;/* Firefox */
+ -ms-user-select:none;/* Internet Explorer/Edge */
+ user-select:none;}
+input[type="radio"] + label span{cursor:default;-webkit-touch-callout:none;/* iOS Safari */
+ -webkit-user-select:none;/* Chrome/Safari/Opera */
+ -khtml-user-select:none;/* Konqueror */
+ -moz-user-select:none;/* Firefox */
+ -ms-user-select:none;/* Internet Explorer/Edge */
+ user-select:none;}
+img{user-drag:none;user-select:none;-moz-user-select:none;-webkit-user-drag:none;-webkit-user-select:none;-ms-user-select:none;}
+/* width */
+::-webkit-scrollbar{width:5px;}
+/* Track */
+::-webkit-scrollbar-track{box-shadow:inset 0 0 5px white;border-radius:5px;}
+/* Handle */
+::-webkit-scrollbar-thumb{background:#d8d3d4;border-radius:5px;}
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover{background:#b30000;}
+video{position:absolute}
+
+ object {
+            overflow: hidden;
+            padding: 0px;
+            margin: 0px;
+        }
+
+
+.container{width:1280px;height:720px;margin:0 auto;background:#000000}
+#creditsPage{background:#000;position:absolute;width:1280px;height:720px;display:block;}
+#creditsPage2{background:url(images/CreditsOK_2023.jpg);position:absolute; width:1280px;height:720px;display:none;}
+.page{position:absolute;width:1280px;height:720px;top:0;left:0;background:url(images/Plain_BG.jpg);}
+#startPg{display:none;position:absolute;}
+#clickStart{display:none;position:absolute;cursor: pointer;}
+#introScene{display:none;position:absolute;background:url(images/location/livingRoom.png);animation:fadeIn 2s forwards;}
+#startVid1, #startVid2, #startVid3, #startVid4, #startVid5, #startVid6, #readyVid{display: none}
+
+#naviContainer{display: none;}
+#leftBtn{background:url(images/3_butts_01.png); width: 64px; height:79px; position: absolute; top: 641px;left: 1041px; cursor: pointer;}
+#rightBtn{background:url(images/3_butts_03.png); width: 64px; height:79px; position: absolute;    top: 641px;left: 1168px;cursor: pointer;}
+#homeBtn{background:url(images/3_butts_02.png); width: 64px; height:79px; position: absolute;     top: 641px;left: 1104px;cursor: pointer;}
+
+#leftBtn:hover{background:url(images/3_butts_click1.png);}
+#rightBtn:hover{background:url(images/3_butts_click2.png);}
+#homeBtn:hover{background:url(images/3_butts_click3.png);}
+
+#bgAudBtn{background: url(images/music.png); width: 60px; height: 60px; position: absolute;     top: 22px;right: 35px; cursor: pointer;}
+
+
+#bgGameBtn{background: url(images/music.png); width: 60px; height: 60px; position: absolute; top: 28px;
+    left: 1186px; cursor: pointer;}
+
+#startGameBtn{background: url(images/start_blinks.gif); width:261px; height:123px; position: absolute;top: 399px; left: 962px; cursor: pointer; display: none; }
+
+#startGameBtn:hover{background: url(images/start_buttonClick.png);}
+
+#gamePage{display: none; position: absolute;}
+
+.dia{ width: 175px; height: 104px; position: absolute; }
+.use{ font-size:35px;  font-family: "Arial Rounded MT Bold", "Helvetica Rounded", Arial, sans-serif;
+    font-weight: bold; top: 343px;left: 127px; position: absolute;width:1050px; text-align: center; display: none;}
+.names{ width: 312px; height: 42px; position: absolute;}
+
+#penaltyArea{    font-family: "Arial Rounded MT Bold", "Helvetica Rounded", Arial, sans-serif;
+    font-weight: bold; font-size: 21px; position: absolute;     top: 107px;left: 127px;}
+
+#use5, #use6, #use8{top: 332px;}
+
+#dia0{ background: url(images/dia0.png);}
+#dia1{ background: url(images/dia1.png);}
+#dia2{ background: url(images/dia2.png);}
+#dia3{ background: url(images/dia3.png);}
+#dia4{ background: url(images/dia4.png);}
+#dia5{ background: url(images/dia5.png);}
+#dia6{ background: url(images/dia6.png);}
+#dia7{ background: url(images/dia7.png);}
+#dia8{ background: url(images/dia8.png);}
+#dia9{ background: url(images/dia9.png);}
+
+#dia0:hover{ background: url(images/dia0_h.png);}
+#dia1:hover{ background: url(images/dia1_h.png);}
+#dia2:hover{ background: url(images/dia2_h.png);}
+#dia3:hover{ background: url(images/dia3_h.png);}
+#dia4:hover{ background: url(images/dia4_h.png);}
+#dia5:hover{ background: url(images/dia5_h.png);}
+#dia6:hover{ background: url(images/dia6_h.png);}
+#dia7:hover{ background: url(images/dia7_h.png);}
+#dia8:hover{ background: url(images/dia8_h.png);}
+#dia9:hover{ background: url(images/dia9_h.png);}
+
+.diaNum0{top: 56px; left: 178px;}
+.diaNum1{top: 56px; left: 382px;}
+.diaNum2{top: 56px; left: 584px;}
+.diaNum3{top: 56px; left: 787px;}
+.diaNum4{top: 56px; left: 991px;}
+.diaNum5{top: 176px; left: 233px;}
+.diaNum6{top: 176px; left: 437px;}
+.diaNum7{top: 176px; left: 640px;}
+.diaNum8{top: 176px; left: 844px;}
+.diaNum9{top: 176px; left: 1047px;}
+
+.dia:hover{ width: 215px; height: 128px; cursor: pointer;}
+
+.diaNum0:hover{top: 40px;left: 161px; }
+.diaNum1:hover{top: 40px; left: 365px; }
+.diaNum2:hover{top: 40px; left: 567px; }
+.diaNum3:hover{top: 40px; left: 770px; }
+.diaNum4:hover{top: 40px; left: 974px; }
+.diaNum5:hover{top: 165px; left: 216px; }
+.diaNum6:hover{top: 165px; left: 420px; }
+.diaNum7:hover{top: 165px; left: 623px; }
+.diaNum8:hover{top: 165px; left: 827px; }
+.diaNum9:hover{top: 165px; left: 1030px;}
+
+.nameNum0{top: 461px;left: 198px;}
+.nameNum1{top: 461px; left: 534px;}
+.nameNum2{top: 461px; left: 870px;}
+.nameNum3{top: 517px; left: 366px;}
+.nameNum4{top: 517px; left: 702px;}
+.nameNum5{top: 572px; left: 198px;}
+.nameNum6{top: 572px; left: 534px;}
+.nameNum7{top: 572px; left: 870px;}
+.nameNum8{top: 628px; left: 366px;}
+.nameNum9{top: 628px; left: 702px;}
+
+.nameNum0:hover{top: 458px;left: 177px;}
+.nameNum1:hover{top: 458px; left: 513px;}
+.nameNum2:hover{top: 458px; left: 849px;}
+.nameNum3:hover{top: 514px; left: 345px;}
+.nameNum4:hover{top: 514px; left: 681px;}
+.nameNum5:hover{top: 569px; left: 177px;}
+.nameNum6:hover{top: 569px; left: 513px;}
+.nameNum7:hover{top: 569px; left: 849px;}
+.nameNum8:hover{top: 625px; left: 345px;}
+.nameNum9:hover{top: 625px; left: 681px;}
+
+.names:hover{ width: 353px; height: 48px; cursor: pointer;}
+
+#name0{background: url(images/name0.png);}
+#name1{background: url(images/name1.png);}
+#name2{background: url(images/name2.png);}
+#name3{background: url(images/name3.png);}
+#name4{background: url(images/name4.png);}
+#name5{background: url(images/name5.png);}
+#name6{background: url(images/name6.png);}
+#name7{background: url(images/name7.png);}
+#name8{background: url(images/name8.png);}
+#name9{background: url(images/name9.png);}
+
+#name0:hover{background: url(images/name0_h.png);}
+#name1:hover{background: url(images/name1_h.png);}
+#name2:hover{background: url(images/name2_h.png);}
+#name3:hover{background: url(images/name3_h.png);}
+#name4:hover{background: url(images/name4_h.png);}
+#name5:hover{background: url(images/name5_h.png);}
+#name6:hover{background: url(images/name6_h.png);}
+#name7:hover{background: url(images/name7_h.png);}
+#name8:hover{background: url(images/name8_h.png);}
+#name9:hover{background: url(images/name9_h.png);}
+
+.diaTick{background: url(images/tick.png);width:57px; height:58px; position: inherit;top: 67px;left: 138px; position: inherit; }
+
+.diaCross{background: url(images/cross.png);width:57px; height:58px; position: inherit;top: 67px;left: 138px; position: inherit; }
+
+
+.nameTick{background: url(images/tick.png);width:57px; height:58px; position: inherit;top: -9px;left: 272px; position: inherit; }
+
+.nameCross{background: url(images/cross.png);width:57px; height:58px; position: inherit;top: -9px;left: 272px; position: inherit; }
+#wellDone{background: #00000094; position:absolute;width:1280px;height:720px;top:0;left:0;display: none;}
+#tryAgain{background: #00000094; position:absolute;width:1280px;height:720px;top:0;left:0; display: none;}
+
+#wellDoneImg{background: url(images/well_done.png);width: 418px; height: 105px; position: absolute; top: 31px; left: 459px;}
+
+#tryAgainImg{background: url(images/try_again.png);width: 418px; height: 105px; position: absolute;  top: 31px; left: 459px;}
+
+#timer{position: absolute;top: 61px;left: 59px;width: 20px;height: 100px;font-size: 42px;font-family: "digital7"; }
+
+#startVid7,#startVid8{display: none; }
+
+#penaltyBox{ font-family: "Arial Rounded MT Bold", "Helvetica Rounded", Arial, sans-serif;font-weight: bold; font-size: 27px; position: absolute; top: 286px;left: 991px;}
+
+#timeTaken{ font-family: "Arial Rounded MT Bold", "Helvetica Rounded", Arial, sans-serif;font-weight: bold; font-size: 27px; position: absolute; top: 333px;left: 941px;}
+
+
+
+#scoreArea{display: none; }
+
+#playAgain{ width: 344px;height: 107px;position: absolute;top: 290px;left: 468px; cursor: pointer; display: none;}
+#gameContainer{display: none;}
+
+.blink {
+        animation: blinkAni .5s steps(5, start) infinite;
+        -webkit-animation: blinkAni .5s steps(5, start) infinite;
+      }
+
+
+      @keyframes blinkAni {
+        0% {
+          background: url(images/3_butts_03.png);
+        }
+           40% {
+          background: url(images/3_butts_03.png);
+        }
+          50% {
+          background: url(images/3_butts_click2.png);
+        }
+           100% {
+          background: url(images/3_butts_click2.png);
+        }
+      }
+      @-webkit-keyframes blinkAni {
+         0% {
+          background: url(images/3_butts_03.png);
+        }
+           40% {
+          background: url(images/3_butts_03.png);
+        }
+          50% {
+          background: url(images/3_butts_click2.png);
+        }
+           100% {
+          background: url(images/3_butts_click2.png);
+        }
+      }

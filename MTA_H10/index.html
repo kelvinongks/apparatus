@@ -1,0 +1,213 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=EmulateIE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width">
+    <title>MOE CPDD - Match the Apparatus </title>
+    <!--[if lt IE 9]>  
+    <script type="text/javascript" src="assets/js/jquery-1.11.3.min.js?ver=1"></script>
+    <![endif]-->
+    <!--[if (gte IE 9) | (!IE)]><!-->
+    <link rel="stylesheet" type="text/css" href="assets/js/jquery-ui.css">
+    <script type="text/javascript" src="assets/js/jquery-2.1.4.min.js?ver=1"></script>
+    <script src="assets/js/jquery-ui.js"></script>
+
+    <!--<![endif]-->
+    <link href="assets/styles.css" rel="stylesheet" type="text/css">
+    <script src="assets/js/jquery.mousewheel.js"></script>
+    <script src="assets/js/jquery.mousewheel.min.js"></script>
+
+</head>
+<!--<body oncontextmenu="return false;">-->
+
+<body>
+
+    <div id="wrapper">
+        <audio id="bgAud">
+            <source src="assets/audio/BG_music.mp3" type="audio/mp3">
+        </audio>
+        <audio id="gameAud">
+            <source src="assets/audio/game_music.mp3" type="audio/mp3">
+        </audio>
+        
+         <audio id="correctAud">
+            <source src="assets/audio/correct.mp3" type="audio/mp3">
+        </audio>
+        
+         <audio id="wrongAud">
+            <source src="assets/audio/wrong.mp3" type="audio/mp3">
+        </audio>
+        <div class="container">
+            <div class="main">
+
+
+
+
+                <div id="creditsPage" class="page">
+                    <video id='creditsClip' autoplay="autoplay" muted width='1280' height='720' style='display:block;' onended="creditOnended()">
+                        <source src='assets/videos/pmucredits.mp4' type='video/mp4'>Your browser does not support the HTML5 video tag.
+                    </video>
+
+                </div>
+                
+                 <div id="creditsPage2" class="page"></div>
+
+                <video id='clickStart' muted width='1280' height='720' loop>
+                    <source src='assets/videos/clickStart.mp4' type='video/mp4'>Your browser does not support the HTML5 video tag.
+                </video>
+                
+                
+
+                <div id="startPg" class="page">
+
+
+
+                    <video id='introVid' width='1280' height='720'>
+                        <source src='assets/videos/intro1.mp4' type='video/mp4'>Your browser does not support the HTML5 video tag.
+                    </video>
+                    
+                    <div id="startGameBtn"></div>
+
+                    <video id='startVid1' width='1280' height='720'>
+                        <source src='assets/videos/1_1.mp4' type='video/mp4'>Your browser does not support the HTML5 video tag.
+                    </video>
+                    <video id='startVid2' width='1280' height='720'>
+                        <source src='assets/videos/1_2.mp4' type='video/mp4'>Your browser does not support the HTML5 video tag.
+                    </video>
+                    <video id='startVid3' width='1280' height='720'>
+                        <source src='assets/videos/1_3.mp4' type='video/mp4'>Your browser does not support the HTML5 video tag.
+                    </video>
+                    <video id='startVid4' width='1280' height='720'>
+                        <source src='assets/videos/1_4.mp4' type='video/mp4'>Your browser does not support the HTML5 video tag.
+                    </video>
+                    <video id='startVid5' width='1280' height='720'>
+                        <source src='assets/videos/1_5.mp4' type='video/mp4'>Your browser does not support the HTML5 video tag.
+                    </video>
+                    <video id='startVid6' width='1280' height='720' >
+                        <source src='assets/videos/1_6.mp4' type='video/mp4'>Your browser does not support the HTML5 video tag.
+                    </video>
+
+
+                   
+
+                    <video id='startVid7' width='1280' height='720' muted>
+                        <source src='assets/videos/video3.mp4' type='video/mp4'>Your browser does not support the HTML5 video tag.
+                    </video>
+                    <div id="scoreArea">
+                        <div id="penaltyBox"></div>
+                        <div id="timeTaken"></div>
+                    </div>
+                    
+                     <video id='startVid8' width='1280' height='720' muted>
+                        <source src='assets/videos/video4.mp4' type='video/mp4'>Your browser does not support the HTML5 video tag.
+                    </video>
+                    
+                   <div id="playAgain"></div>
+
+                    <div id="naviContainer">
+                        <div id="leftBtn"></div>
+                        <div id="homeBtn"></div>
+                        <div id="rightBtn"></div>
+                        <div id="bgAudBtn"></div>
+                       
+
+                    </div>
+                    
+                     <video id='readyVid' width='1280' height='720' muted>
+                        <source src='assets/videos/video2.mp4' type='video/mp4'>Your browser does not support the HTML5 video tag.
+                    </video>
+
+                    <!-- <div id="startGameBtn"></div>-->
+
+
+
+                </div>
+
+                <div id="gamePage">
+
+                     <div id="bgGameBtn"></div>
+                    <div id="timer">00:00</div>
+                    <div id="penaltyArea">0</div>
+
+                    <div id="gameContainer">
+
+                    <div id="digramArea">
+
+                     <div id="dia0" class="dia"></div>
+                     <div id="dia1" class="dia"></div>
+                     <div id="dia2" class="dia"></div>
+                     <div id="dia3" class="dia"></div>
+                     <div id="dia4" class="dia"></div>
+                     <div id="dia5" class="dia"></div>
+                     <div id="dia6" class="dia"></div>
+                     <div id="dia7" class="dia"></div>
+                     <div id="dia8" class="dia"></div>
+                     <div id="dia9" class="dia"></div>
+                     
+
+                    </div>
+                    <div id="useArea">
+
+                        <div id="use0" class="use">To contain chemicals</div>
+                        <div id="use1" class="use">To contain chemicals for mixing when heating is not required</div>
+                        <div id="use2" class="use">To measure the volume of solutions and liquids</div>
+                        <div id="use3" class="use">To measure time</div>
+                        <div id="use4" class="use">To measure temperature</div>
+                        <div id="use5" class="use">To measure out variable volumes of solutions and liquids accurately to the nearest 0.05 cm&#179</div>
+                        <div id="use6" class="use">To measure out a fixed volume (e.g., 25.0cm&#179; ) of solution or liquid</div>
+                        <div id="use7" class="use">To collect and measure the volume of gases</div>
+                        <div id="use8" class="use">To contain a small amount of chemicals for mixing and/or heating</div>
+                        <div id="use9" class="use">To measure mass accurately</div>
+
+                    </div>
+                    <div id="nameArea">
+                        <div id="name0"  class="names"></div>
+                    <div id="name1"  class="names"></div>
+                    <div id="name2"  class="names"></div>
+                    <div id="name3"  class="names "></div>
+                    <div id="name4"  class="names"></div>
+                    <div id="name5"  class="names "></div>
+                    <div id="name6"  class="names"></div>
+                    <div id="name7"  class="names"></div>
+                    <div id="name8"  class="names"></div>
+                    <div id="name9"  class="names"></div>
+</div>
+                    </div>
+
+
+                    <div id="wellDone">
+                        <div id="wellDoneImg"></div>
+                    </div>
+                    <div id="tryAgain">
+                        <div id="tryAgainImg"></div>
+                    </div>
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+        <script src="assets/js/jquery-ui.js"></script>
+        <script src="assets/js/jquery.ui.touch-punch.min.js"></script>
+        <script src="assets/js/script.js"></script>
+
+
+
+</body>
+
+</html>
